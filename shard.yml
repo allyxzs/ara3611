@@ -1,0 +1,10 @@
+name: ara3611
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Trail Routes Scale & Distance Calculator — converts map measurements for trail routes: real distance and area from the scale you type in (ARA 3611, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3611:
+    main: src/main.cr
